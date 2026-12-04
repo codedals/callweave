@@ -1,0 +1,43 @@
+/target/
+/classes/
+/checkouts/
+/.lein-*
+/.nrepl-port
+/.prepl-port
+/.cpcache/
+pom.xml
+pom.xml.asc
+*.jar
+*.class
+
+# Local configuration and credentials
+.env
+.env.*
+profiles.clj
+config.edn
+*credentials*.json
+*service-account*.json
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Runtime data and debugging artifacts
+/logs/
+*.log
+*.log.*
+/audio/
+/tmp/
+/temp/
+*scratch*
+*debug*
+*.bak
+*.new
+*~
+*.swp
+
+# Local tool settings
+**/.claude/settings.local.json
+**/CLAUDE.local.md
+.aider*
+.DS_Store
